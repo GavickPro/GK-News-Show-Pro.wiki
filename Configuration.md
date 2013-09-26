@@ -1,11 +1,11 @@
-## Basic settings
+### Basic settings
 
-## Widget layout
+### Widget layout
 
-## Autoanimation settings
+### Autoanimation settings
 
-## Article layout
+### Article layout
 
-## Link format
+### Link format
 
-## Cache settings
+### Cache settings
