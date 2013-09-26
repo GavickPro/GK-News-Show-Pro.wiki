@@ -1,0 +1,1 @@
+Welcome to the GK-News-Show-Pro wiki!
