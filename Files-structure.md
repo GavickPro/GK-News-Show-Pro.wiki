@@ -2,10 +2,10 @@ The GK NSP widget is a quite complex extension, that's why it is worth to know t
 
 The widget stores their data in the main two places:
 
-* wp-uploads
+* **wp-uploads**
     * **gk_nsp_cache** - it stores the cached images
     * **gk_nsp_external_data** - it stores the XML and JSON files with user data
-* wp-content/plugins/gk-nsp
+* **wp-content/plugins/gk-nsp**
     * **article_formats** - place for all article formats (*.format files)
     * **article_wrappers** - place for all article wrappers
     * **data_sources** - place for all data sources
@@ -14,4 +14,3 @@ The widget stores their data in the main two places:
     * **gk-nsp.php** - main widget file
     * **gk-nsp-form.php** - file used to generate the back-end form
     * **gk-nsp-helpers.php** - file with additional helper functions
-
