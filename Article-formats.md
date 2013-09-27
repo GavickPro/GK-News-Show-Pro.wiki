@@ -33,4 +33,4 @@ You can use the available tags in the following structure:
 
 You can select the article format in the **article layout** settings tab:
 
-[screen]
+![Article layout selector](http://demo.gavick.com/github-docs/gk-nsp/article-layout-1.png)
