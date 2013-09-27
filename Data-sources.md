@@ -106,7 +106,7 @@ Some examples of the fields usage:
 *  **orderby** - currently it is limited to wordpress posts and woocommerce product queries. 
 *  **order** - you can use it mainly when the **orderby** field is used.
 
-[screen]
+![Data source selection](http://demo.gavick.com/github-docs/gk-nsp/data-source-1.png)
 
 ### Main file
 
