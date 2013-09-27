@@ -2,7 +2,7 @@ Article wrapper is a container displayed around the articles. It is responsible 
 
 You can select the article wrapper on the **Widget layout** tab:
 
-[screen]
+![Article wrapper selector](http://demo.gavick.com/github-docs/gk-nsp/article-wrapper-1.png)
 
 All article wrappers are located in the **article_wrappers** directory. Every article wrapper contains the following elements:
 
@@ -102,7 +102,7 @@ Additionaly for the options of the **select** type you can define options as the
 
 The tab with the article wrapper settings will appear after selecting specific article wrapper:
 
-[screen]
+![Article wrapper settings](http://demo.gavick.com/github-docs/gk-nsp/article-wrapper-2.png)
 
 ### Main file
 
