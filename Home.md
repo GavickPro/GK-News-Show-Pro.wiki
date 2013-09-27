@@ -12,10 +12,10 @@ It is possible to add own data sources, article wrappers and article formats. It
 
 ##Table of Contents
 
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Configuration](Widget configuration)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Files-structure](Files structure)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Translations](Translations)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Filters-and-hooks](Filters and actions)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Data-sources](Data sources)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Article-wrappers](Article wrappers)
-* [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Article-formats](Article formats)
+* [Widget configuration](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Configuration)
+* [Files structure](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Files-structure)
+* [Translations](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Translations)
+* [Filters and actions](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Filters-and-hooks)
+* [Data sources](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Data-sources)
+* [Article wrappers](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Article-wrappers)
+* [Article formats](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Article-formats)
