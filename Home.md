@@ -10,7 +10,7 @@ It is great for displaying your data from the following data sources:
 
 It is possible to add own data sources, article wrappers and article formats. It makes GK NSP a very powerful and extensible widget.
 
-Table of Contents:
+##Table of Contents
 
 * [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Configuration](Widget configuration)
 * [https://github.com/GavickPro/GK-News-Show-Pro/wiki/Files-structure](Files structure)
