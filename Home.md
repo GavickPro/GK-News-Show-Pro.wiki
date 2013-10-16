@@ -12,6 +12,7 @@ It is possible to add own data sources, article wrappers and article formats. It
 
 ##Table of Contents
 
+* [Installation](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Installation)
 * [Widget configuration](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Configuration)
 * [Files structure](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Files-structure)
 * [Translations](https://github.com/GavickPro/GK-News-Show-Pro/wiki/Translations)
