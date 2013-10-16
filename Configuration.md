@@ -45,12 +45,12 @@ You can specify the image position using the **Position** option:
 
 The info block uses the following tags:
 
-* **%DATE** - item publish date
-* **%CATEGORY** - item category
-* **%AUTHOR** - item author name
-* **%COMMENTS** - item comments count
-* **%REVIEWS** - item reviews count (only WooCommerce)
-* **%PRICE** - item price (only WooCommerce)
+* **{DATE}** - item publish date
+* **{CATEGORY}** - item category
+* **{AUTHOR}** - item author name
+* **{COMMENTS}** - item comments count
+* **{REVIEWS}** - item reviews count (only WooCommerce)
+* **{PRICE}** - item price (only WooCommerce)
 
 If some tag isn't replaced by proper value please check if it is supported in the selected data source.
 
