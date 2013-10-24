@@ -38,6 +38,8 @@ Every element has additional specific settings.
 
 Please remember that some of the settings won't work in the article wrappers other than default and when article format will be used.
 
+It is possible to display a popup with original image when option **Image popup** is enabled. Then the Thickbox with original image will be displayed after clicking the image inside the article.
+
 You can specify the image position using the **Position** option:
 
 * **Top** - image will be displayed over the article content
