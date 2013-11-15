@@ -8,7 +8,9 @@ Below there is presented the test article format which uses all tags available i
 ID: {ID}<br />
 URL: {URL}<br />
 TITLE: {TITLE}<br />
+ESCAPED TITLE: {TITLE_ESC}<br />
 TEXT: {TEXT}<br />
+RESIZED IMAGE: {IMAGE}<br />
 IMAGE_FULL: {IMAGE_FULL}<br />
 IMAGE_LARGE: {IMAGE_LARGE}<br />
 IMAGE_MEDIUM: {IMAGE_MEDIUM}<br />
@@ -18,6 +20,7 @@ AUTHOR_ID: {AUTHOR_ID}<br />
 AUTHOR_NAME: {AUTHOR_NAME}<br />
 AUTHOR_URL: {AUTHOR_URL}<br />
 DATE: {DATE}<br />
+DATE IN W3C FORMAT: {DATE_W3C}<br />
 COMMENT_COUNT: {COMMENT_COUNT}<br />
 COMMENTS: {COMMENTS}<br />
 ```
