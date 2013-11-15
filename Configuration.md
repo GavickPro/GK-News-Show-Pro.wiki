@@ -2,9 +2,11 @@
 
 ![Basic settings](http://demo.gavick.com/github-docs/gk-nsp/basic.png)
 
-The basic settings contains very important setting - the data source selector. In this option you can select which kind of data will be displayed by widget.
+The basic settings contains very important option - the data source selector. In this option you can select which kind of data will be displayed by widget.
 
-Depending of the selected data source there will be displayed other options like textarea for the additional params (categories slugs, tag names, RSS feed URLs etc.), ordering options and offset parameter.
+The CSS suffix is also a very important option - thanks to it you can define the CSS class which will be added to the widget main wrapper.
+
+Depending of the selected data source there will be displayed other options like textarea for the additional params (categories slugs, tag names, RSS feed URLs etc.), displaying one article per category, ordering options and offset parameter.
 
 The offset param is very useful if you need to adjust a range of displayed posts.
 
@@ -44,6 +46,8 @@ You can specify the image position using the **Position** option:
 
 * **Top** - image will be displayed over the article content
 * **Left** - image will be displayed as a first column when the second column will contain the article content. This option will work only if the image order value is set to **1**.
+
+In the image section you can also enable the image popup and image filters (greyscale and sepia). Thans to these settings you can easily create image galleries.
 
 The info block uses the following tags:
 
