@@ -1,4 +1,4 @@
-Below there is a list of available filters and actions - if you need anya dditional hooks or filters - let us know.
+Below there is a list of available filters and actions - if you need any additional hooks or filters - let us know.
 
 ### Filters
 
