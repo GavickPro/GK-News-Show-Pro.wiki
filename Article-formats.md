@@ -1,4 +1,4 @@
-Article format is an useful functionality which can be used to achieve own article hTML structure . Currently you can use the article formats in the default article wrapper.
+Article format is an useful functionality which can be used to achieve own article HTML structure. Currently you can use the article formats in the default article wrapper.
 
 You can create own article formats in the **article_formats** directory inside the widget catalog. Your file with the article format must have the **.format** file extension.
 
